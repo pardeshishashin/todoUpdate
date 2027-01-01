@@ -101,7 +101,6 @@
       }
     }
   },
-  "defaultProject": "angular-to-do-list",
   "cli": {
     "analytics": "057c38da-dd35-4057-a77b-4bf6a16df1d2"
   }
